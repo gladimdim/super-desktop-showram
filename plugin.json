@@ -1,0 +1,35 @@
+{
+  "api": 1,
+  "categories": [
+    "system",
+    "monitoring"
+  ],
+  "description": "Diablo II-style glowing RAM vessel in the top bar with a bold usage label (24Gb) and a live memory & process breakdown popup.",
+  "id": "showram",
+  "minHost": "1.6.0",
+  "name": "ShowRam",
+  "surfaces": [
+    {
+      "id": "main",
+      "qml": "Toolbar.qml",
+      "size": 72,
+      "slot": "toolbar.item",
+      "tooltip": "RAM usage · click for memory breakdown · right-click to cycle label"
+    },
+    {
+      "height": 378,
+      "id": "details",
+      "qml": "Popup.qml",
+      "size": 336,
+      "slot": "popup"
+    },
+    {
+      "height": 220,
+      "id": "settings",
+      "qml": "Settings.qml",
+      "slot": "settings.page",
+      "title": "ShowRam"
+    }
+  ],
+  "version": "1.0.0"
+}
